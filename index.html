@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Peach Caffe</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <div class="brand">
+        <span class="logo">PC</span>
+        <div>
+          <h1>Peach Caffe</h1>
+          <small>Warm. Fresh. Local.</small>
+        </div>
+      </div>
+
+      <nav class="tabs" id="tabs" aria-label="Primary">
+        <button data-target="home" class="tab active" aria-current="page">Home</button>
+        <button data-target="menu" class="tab">Menu</button>
+        <button data-target="cart" class="tab">Cart (<span id="cartCount">0</span>)</button>
+        <button data-target="about" class="tab">About</button>
+        <button data-target="contact" class="tab">Contact</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="section show" aria-labelledby="home-title">
+      <div class="container hero">
+        <div class="hero-text">
+          <p class="hero-label">Now pouring &middot; Winter Peaches</p>
+          <h2 id="home-title">Your daily calm, with a hint of peach.</h2>
+          <p class="hero-lede">Crafted espresso, fragrant teas, and seasonal pastries. Order ahead, find your cozy seat, and skip the line.</p>
+          <div class="actions">
+            <a href="#menu" data-jump="menu" class="btn primary">Browse Menu</a>
+            <a href="#about" data-jump="about" class="btn ghost">Our Story</a>
+          </div>
+          <div class="hero-meta" aria-hidden="true">
+            <div>
+              <strong>12</strong>
+              <span>Signature pours</span>
+            </div>
+            <div>
+              <strong>5</strong>
+              <span>Peach pastries</span>
+            </div>
+            <div>
+              <strong>10 min</strong>
+              <span>Avg. pickup time</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-img" aria-hidden="true">
+          <div class="hero-photo">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=1500&auto=format&fit=crop" alt="Pour-over coffee with peaches and herbs" />
+            <span class="hero-badge">
+              House-made peach syrup
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="section" aria-labelledby="menu-title">
+      <div class="container">
+        <div class="section-head">
+          <h3 id="menu-title">Menu</h3>
+          <div class="filters">
+            <input id="search" class="input" placeholder="Search drinks, pastries..." aria-label="Search menu" />
+            <div id="categories" class="pillbar" role="tablist" aria-label="Filter by category"></div>
+          </div>
+        </div>
+        <div id="menuGrid" class="grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="cart" class="section" aria-labelledby="cart-title">
+      <div class="container">
+        <h3 id="cart-title">Your Cart</h3>
+        <div id="cartItems" class="stack"></div>
+        <div id="cartSummary" class="summary hidden"></div>
+      </div>
+    </section>
+
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="container narrow">
+        <h3 id="about-title">About Peach Caffe</h3>
+        <p>
+          We source beans from small roasters, bake pastries every morning, and bring seasonal flavors&mdash;like our
+          signature <strong>Peach Latte</strong>&mdash;to the community.
+        </p>
+        <ul>
+          <li>Local ingredients and ethical sourcing</li>
+          <li>Daily baked goods and small-batch syrups</li>
+          <li>Student-friendly study vibes &amp; reliable Wi-Fi</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="container">
+        <h3 id="contact-title">Contact &amp; Hours</h3>
+        <div class="two">
+          <div class="info">
+            <p><strong>Address:</strong> 123 Peach Ave, Alexandria, VA</p>
+            <p><strong>Phone:</strong> (571) 555-0123</p>
+            <div class="contact">
+              <p><strong>Email:</strong> hello@peachcaffe.com</p>
+              <p><strong>Instagram:</strong> @peachcaffe</p>
+              <p><strong>Hours</strong></p>
+              <ul>
+                <li>Mon &ndash; Fri: 7:00 AM &ndash; 7:00 PM</li>
+                <li>Sat &ndash; Sun: 8:00 AM &ndash; 5:00 PM</li>
+              </ul>
+            </div>
+          </div>
+          <div class="map" aria-hidden="true">
+            <iframe
+              title="Peach Caffe on Google Maps"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3103.47614108514!2d-77.05397792358995!3d38.80483567174215!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89b7b0973bbadbbf%3A0xe9159f4a5a4f4c4!2sAlexandria%2C%20VA!5e0!3m2!1sen!2sus!4v1700000000000"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              style="border:0;width:100%;height:100%;border-radius:18px"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="checkout" class="section" aria-labelledby="checkout-title">
+      <div class="container">
+        <h3 id="checkout-title">Checkout</h3>
+
+        <div class="two">
+          <form id="checkoutForm" class="form" novalidate>
+            <label class="lbl">Contact</label>
+            <div class="two">
+              <input id="coName" class="input" placeholder="Full name" required />
+              <input id="coEmail" class="input" type="email" placeholder="Email" required />
+            </div>
+
+            <div class="two">
+              <input id="coPhone" class="input" type="tel" placeholder="Phone (optional)" />
+              <select id="coMethod" class="input" required>
+                <option value="pickup" selected>Pickup</option>
+                <option value="dine-in">Dine-in</option>
+              </select>
+            </div>
+
+            <label class="lbl" for="coTime">Pickup time</label>
+            <input id="coTime" class="input" type="time" />
+
+            <label class="lbl" for="coNotes">Notes</label>
+            <textarea id="coNotes" class="input" rows="4" placeholder="Allergies, special instructions..."></textarea>
+
+            <button id="placeOrderBtn" class="btn primary" type="submit">Place Order</button>
+            <p id="formError" class="error hidden" role="alert"></p>
+          </form>
+
+          <div>
+            <h4>Order Summary</h4>
+            <div id="checkoutSummary" class="summary">
+              <!-- Filled by script -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="receipt" class="section" aria-labelledby="receipt-title">
+      <div class="container narrow">
+        <h3 id="receipt-title">Order Confirmation</h3>
+        <div id="receiptBox" class="summary" style="margin-top:12px">
+          <!-- Filled by script -->
+        </div>
+        <div style="margin-top:12px; display:flex; gap:10px">
+          <button id="newOrder" class="btn">Back to Home</button>
+          <button id="viewMenu" class="btn primary">Order More</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="mName">
+    <div id="modalBackdrop" class="modal-backdrop"></div>
+    <div class="modal-box">
+      <button id="modalClose" class="modal-close" aria-label="Close menu">&times;</button>
+      <div class="modal-body">
+        <div class="modal-left">
+          <img id="mImg" src="" alt="" />
+        </div>
+        <div class="modal-right">
+          <h4 id="mName"></h4>
+          <p id="mDesc" class="muted"></p>
+
+          <label class="lbl">
+            Size
+            <div id="mSize" class="pillbar"></div>
+          </label>
+
+          <label class="lbl">
+            Milk
+            <div id="mMilk" class="pillbar"></div>
+          </label>
+
+          <div class="chkrow">
+            <label>
+              <input id="mShot" type="checkbox" />
+              Extra espresso shot (+$1.00)
+            </label>
+          </div>
+
+          <div class="modal-actions">
+            <div>
+              <div class="muted">Current price</div>
+              <div id="mPrice" style="font-size:20px;font-weight:700">$0.00</div>
+            </div>
+            <button id="mAdd" class="btn primary" type="button">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container foot">
+      <span>&copy; <span id="year"></span> Peach Caffe.</span>
+      <div class="links">
+        <a href="mailto:hello@peachcaffe.com">Email</a>
+        <a href="https://instagram.com/peachcaffe" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
